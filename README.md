@@ -62,3 +62,9 @@ This project is part of my **Occupational Internship Report**, submitted as a pa
 ## Credits
 
 Made with ❤️ by [Carlos Barranca](https://github.com/justcarlux). Logo by [alecsodev](https://www.instagram.com/alecsodev).
+
+### Sounds
+
+- [magic_game_win_success.wav](https://freesound.org/people/MLaudio/sounds/615099/) by [MLaudio](https://freesound.org/people/MLaudio/) ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/))
+- [Failure 01](https://freesound.org/people/rhodesmas/sounds/342756/) by [rhodesmas](https://freesound.org/people/rhodesmas/) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+- [hint.wav](https://freesound.org/people/dland/sounds/320181/) by [dland](https://freesound.org/people/dland/) ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/))
